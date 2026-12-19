@@ -1,0 +1,7 @@
+[200~# pliki tymczasowe edytorów
+*~
+*.swp
+.vscode/
+# artefakty lokalne
+tmp/
+*.log~
